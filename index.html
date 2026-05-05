@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Weekly Skincare Routine — Glow + Pigmentation Focus</title>
+<meta name="description" content="A vegan, cruelty-free weekly skincare routine focused on glow and pigmentation. Daily morning steps plus a night-by-night schedule (Differin · Hydration · AlphaRet).">
+<meta property="og:title" content="Weekly Skincare Routine — Glow + Pigmentation Focus">
+<meta property="og:description" content="Daily morning routine plus a night-by-night schedule. Vegan, cruelty-free, glow-focused.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#8FA68E">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --cream: #FAF7F4;
+    --blush: #F2E8E4;
+    --blush-dark: #E8D5CE;
+    --sage: #8FA68E;
+    --sage-dark: #5C7A5B;
+    --sage-light: #D6E4D5;
+    --warm-gray: #6B6560;
+    --dark: #2C2A28;
+    --mid-gray: #E8E4E0;
+    --light-gray: #F5F3F1;
+    --differin: #EAE0F0;
+    --differin-tag: #8B6BAE;
+    --alparet: #FFF0E0;
+    --alparet-tag: #C47E3A;
+    --hydration: #E0EEF5;
+    --hydration-tag: #3A88B5;
+    --kbeauty: #E8F2E8;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--dark);
+    min-height: 100vh;
+    padding: 40px 24px;
+  }
+
+  .page {
+    max-width: 860px;
+    margin: 0 auto;
+    animation: fadeUp 0.8s ease both;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  /* HEADER */
+  .header {
+    text-align: center;
+    margin-bottom: 28px;
+    position: relative;
+  }
+
+  .header::before {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 2px;
+    background: var(--sage);
+    margin: 0 auto 18px;
+  }
+
+  .header h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 2.6rem;
+    font-weight: 300;
+    letter-spacing: 0.02em;
+    color: var(--dark);
+    line-height: 1.1;
+  }
+
+  .header h1 em {
+    font-style: italic;
+    color: var(--sage-dark);
+  }
+
+  .header .subtitle {
+    margin-top: 10px;
+    font-size: 0.78rem;
+    font-weight: 300;
+    color: var(--warm-gray);
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+
+  .header::after {
+    content: '';
+    display: block;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(to right, transparent, var(--sage), transparent);
+    margin-top: 18px;
+  }
+
+  /* SECTION HEADERS */
+  .section-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 12px;
+    margin-top: 22px;
+  }
+
+  .section-header h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.15rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--sage-dark);
+  }
+
+  .section-header .icon {
+    font-size: 1rem;
+  }
+
+  .section-divider {
+    width: 100%;
+    height: 1px;
+    background: var(--mid-gray);
+    margin: 18px 0;
+  }
+
+  /* MORNING FLOW */
+  .morning-flow {
+    background: var(--blush);
+    border: 1px solid var(--blush-dark);
+    border-radius: 10px;
+    padding: 16px 14px;
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 4px;
+    justify-content: center;
+  }
+
+  .step-pill {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: white;
+    border-radius: 8px;
+    padding: 7px 9px;
+    font-size: 0.68rem;
+    font-weight: 500;
+    text-align: center;
+    line-height: 1.3;
+    color: var(--dark);
+    min-width: 68px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+    position: relative;
+  }
+
+  .step-pill:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  }
+
+  .step-pill.kbeauty {
+    background: var(--kbeauty);
+    border: 1px solid var(--sage-light);
+  }
+
+  .step-pill .kbadge {
+    font-size: 0.55rem;
+    color: var(--sage-dark);
+    font-weight: 500;
+    letter-spacing: 0.05em;
+    margin-top: 2px;
+  }
+
+  .arrow {
+    color: var(--sage);
+    font-size: 1rem;
+    flex-shrink: 0;
+  }
+
+  .morning-note {
+    margin-top: 8px;
+    font-size: 0.7rem;
+    color: var(--warm-gray);
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  .morning-note span {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+  }
+
+  .dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    display: inline-block;
+    flex-shrink: 0;
+  }
+
+  .dot.kbeauty { background: var(--sage); }
+  .dot.note { background: var(--warm-gray); }
+
+  /* NIGHT TABLE */
+  .night-table {
+    width: 100%;
+    border-collapse: separate;
+    border-spacing: 0;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+  }
+
+  .night-table thead th {
+    background: var(--sage-dark);
+    color: white;
+    font-size: 0.72rem;
+    font-weight: 500;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    padding: 10px 14px;
+    text-align: left;
+  }
+
+  .night-table thead th:first-child { width: 90px; }
+  .night-table thead th:nth-child(2) { width: 110px; }
+
+  .night-table tbody tr {
+    transition: filter 0.15s ease;
+  }
+
+  .night-table tbody tr:hover {
+    filter: brightness(0.97);
+  }
+
+  .night-table tbody td {
+    padding: 9px 14px;
+    font-size: 0.74rem;
+    line-height: 1.5;
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+    vertical-align: middle;
+  }
+
+  .night-table tbody tr:last-child td {
+    border-bottom: none;
+  }
+
+  .night-table tbody td:first-child {
+    font-weight: 600;
+    font-size: 0.78rem;
+    text-align: center;
+  }
+
+  .night-table tbody td:nth-child(2) {
+    text-align: center;
+  }
+
+  tr.differin { background: var(--differin); }
+  tr.hydration { background: var(--hydration); }
+  tr.alparet { background: var(--alparet); }
+
+  .type-badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 20px;
+    font-size: 0.68rem;
+    font-weight: 500;
+    color: white;
+    letter-spacing: 0.04em;
+  }
+
+  .type-badge.differin { background: var(--differin-tag); }
+  .type-badge.hydration { background: var(--hydration-tag); }
+  .type-badge.alparet { background: var(--alparet-tag); }
+
+  .step-text {
+    color: var(--dark);
+    line-height: 1.55;
+  }
+
+  .step-text .kstep {
+    color: var(--sage-dark);
+    font-weight: 500;
+  }
+
+  /* KBEAUTY CALLOUT */
+  .kbeauty-callout {
+    background: var(--kbeauty);
+    border: 1px solid var(--sage-light);
+    border-radius: 8px;
+    padding: 8px 14px;
+    font-size: 0.7rem;
+    color: var(--sage-dark);
+    margin-top: 8px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  /* TIPS */
+  .tips-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 0;
+    border: 1px solid var(--mid-gray);
+    border-radius: 10px;
+    overflow: hidden;
+    background: var(--light-gray);
+  }
+
+  .tip {
+    padding: 10px 14px;
+    font-size: 0.73rem;
+    line-height: 1.55;
+    border-bottom: 1px solid var(--mid-gray);
+    color: var(--dark);
+  }
+
+  .tip:nth-child(odd) {
+    border-right: 1px solid var(--mid-gray);
+  }
+
+  .tip:nth-last-child(-n+2) {
+    border-bottom: none;
+  }
+
+  .tip b {
+    color: var(--sage-dark);
+    font-weight: 500;
+  }
+
+  /* FOOTER */
+  .footer {
+    text-align: center;
+    margin-top: 28px;
+    font-size: 0.68rem;
+    color: var(--warm-gray);
+    letter-spacing: 0.06em;
+    font-style: italic;
+    font-family: 'Cormorant Garamond', serif;
+  }
+
+  @media print {
+    body { padding: 20px; background: white; }
+    .step-pill:hover, .night-table tbody tr:hover { transform: none; filter: none; }
+  }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Weekly Skincare Routine<br><em>Glow + Pigmentation Focus</em></h1>
+    <p class="subtitle">Updated with K-Beauty · Vegan &amp; Cruelty-Free</p>
+  </div>
+
+  <!-- MORNING -->
+  <div class="section-header">
+    <span class="icon">☀️</span>
+    <h2>Morning Routine — Daily</h2>
+  </div>
+
+  <div class="morning-flow">
+    <div class="step-pill">Cleanser</div>
+    <span class="arrow">→</span>
+    <div class="step-pill">Hypochlorous<br>Acid</div>
+    <span class="arrow">→</span>
+    <div class="step-pill kbeauty">Torriden<br>Toner<span class="kbadge">✦ K-Beauty</span></div>
+    <span class="arrow">→</span>
+    <div class="step-pill">Eye<br>Cream</div>
+    <span class="arrow">→</span>
+    <div class="step-pill">Vitamin C</div>
+    <span class="arrow">→</span>
+    <div class="step-pill">Azelaic<br>Acid</div>
+    <span class="arrow">→</span>
+    <div class="step-pill">Hyaluronic<br>Acid*</div>
+    <span class="arrow">→</span>
+    <div class="step-pill kbeauty">D'Alba<br>Spray<span class="kbadge">✦ K-Beauty</span></div>
+    <span class="arrow">→</span>
+    <div class="step-pill">Good Molecules<br>Moisturizer</div>
+    <span class="arrow">→</span>
+    <div class="step-pill kbeauty">Beauty of Joseon<br>SPF 50+<span class="kbadge">✦ K-Beauty</span></div>
+  </div>
+
+  <div class="morning-note">
+    <span><span class="dot note"></span> * Apply hyaluronic acid to slightly damp skin or mist face after applying</span>
+    <span><span class="dot kbeauty"></span> ✦ New K-Beauty additions</span>
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- NIGHT -->
+  <div class="section-header">
+    <span class="icon">🌙</span>
+    <h2>Night Routine — Weekly Schedule</h2>
+  </div>
+
+  <table class="night-table">
+    <thead>
+      <tr>
+        <th>Day</th>
+        <th>Type</th>
+        <th>Steps</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr class="differin">
+        <td>Monday</td>
+        <td><span class="type-badge differin">Differin</span></td>
+        <td class="step-text">Cleanser → Hypochlorous → <span class="kstep">Torriden Toner</span> → Eye Cream → Hyaluronic Acid → <span class="kstep">AtoBarrier 365</span> → Differin → thin AtoBarrier seal</td>
+      </tr>
+      <tr class="hydration">
+        <td>Tuesday</td>
+        <td><span class="type-badge hydration">Hydration</span></td>
+        <td class="step-text">Cleanser → Hypochlorous → <span class="kstep">Torriden Toner</span> → Eye Cream → Hyaluronic Acid (x2) → Multi-Peptide + Copper Peptides 1% Serum → <span class="kstep">AtoBarrier 365</span> → Gold Bond</td>
+      </tr>
+      <tr class="alparet">
+        <td>Wednesday</td>
+        <td><span class="type-badge alparet">AlphaRet</span></td>
+        <td class="step-text">Cleanser → Hypochlorous → <span class="kstep">Torriden Toner</span> → Eye Cream → AlphaRet → wait 20 min → <span class="kstep">AtoBarrier 365</span></td>
+      </tr>
+      <tr class="hydration">
+        <td>Thursday</td>
+        <td><span class="type-badge hydration">Hydration</span></td>
+        <td class="step-text">Cleanser → Hypochlorous → <span class="kstep">Torriden Toner</span> → Eye Cream → Hyaluronic Acid (x2) → Multi-Peptide + Copper Peptides 1% Serum → <span class="kstep">AtoBarrier 365</span> → Gold Bond</td>
+      </tr>
+      <tr class="differin">
+        <td>Friday</td>
+        <td><span class="type-badge differin">Differin</span></td>
+        <td class="step-text">Cleanser → Hypochlorous → <span class="kstep">Torriden Toner</span> → Eye Cream → Hyaluronic Acid → <span class="kstep">AtoBarrier 365</span> → Differin → thin AtoBarrier seal</td>
+      </tr>
+      <tr class="hydration">
+        <td>Saturday</td>
+        <td><span class="type-badge hydration">Hydration</span></td>
+        <td class="step-text">Cleanser → Hypochlorous → <span class="kstep">Torriden Toner</span> → Eye Cream → Hyaluronic Acid (x2) → Multi-Peptide + Copper Peptides 1% Serum → <span class="kstep">AtoBarrier 365</span> → Gold Bond</td>
+      </tr>
+      <tr class="alparet">
+        <td>Sunday</td>
+        <td><span class="type-badge alparet">AlphaRet</span></td>
+        <td class="step-text">Cleanser → Hypochlorous → <span class="kstep">Torriden Toner</span> → Eye Cream → AlphaRet → wait 20 min → <span class="kstep">AtoBarrier 365</span></td>
+      </tr>
+    </tbody>
+  </table>
+
+  <div class="kbeauty-callout">
+    ✦ <strong>K-Beauty additions (highlighted in green):</strong> Torriden Toner every night after Hypochlorous · AtoBarrier 365 replaces Good Molecules Moisturizer all nights · D'Alba Spray + Beauty of Joseon SPF every morning
+  </div>
+
+  <div class="section-divider"></div>
+
+  <!-- TIPS -->
+  <div class="section-header">
+    <span class="icon">✨</span>
+    <h2>Application Tips</h2>
+  </div>
+
+  <div class="tips-grid">
+    <div class="tip"><b>Torriden Toner:</b> Apply after Hypochlorous every AM + PM — your hydration foundation layer before all serums.</div>
+    <div class="tip"><b>D'Alba Spray:</b> Mist after Hyaluronic Acid each morning, let absorb before moisturizer for lit-from-within glow.</div>
+    <div class="tip"><b>Beauty of Joseon SPF:</b> Fully replaces your previous SPF — shake before use, zero white cast.</div>
+    <div class="tip"><b>AtoBarrier 365:</b> Replaces Good Molecules Moisturizer all nights — stronger barrier, especially on retinoid nights.</div>
+    <div class="tip"><b>Differin sandwich:</b> AtoBarrier → Differin → thin AtoBarrier seal to minimize irritation.</div>
+    <div class="tip"><b>AlphaRet:</b> Wed + Sun only, never back-to-back. Wait 20 min before moisturizer.</div>
+    <div class="tip"><b>Hyaluronic acid:</b> Always apply to damp skin. Double-layer on hydration nights for extra plumping.</div>
+    <div class="tip"><b>Gold Bond:</b> Hydration nights only — too occlusive after Differin or AlphaRet.</div>
+    <div class="tip"><b>Eye cream:</b> Ring finger, light tapping only. Every AM + PM after Torriden Toner.</div>
+    <div class="tip"><b>Bonus:</b> Add niacinamide serum on one hydration night (after Torriden Toner) to further boost pigmentation results.</div>
+  </div>
+
+  <div class="footer">
+    Vegan · Cruelty-Free · Glow-Focused
+  </div>
+
+</div>
+</body>
+</html>
